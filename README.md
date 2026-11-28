@@ -62,3 +62,4 @@ lovebug-arcade/
 ## Important
 
 This starter is designed for a private, casual two-player game. It does not require passwords or collect payment details. Anyone with the invite link can join while the room exists, so only share it with your intended person. The room state is temporary and resets when the server restarts.
+# lovebug-arcade
